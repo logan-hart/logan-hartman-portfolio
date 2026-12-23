@@ -3,7 +3,6 @@ const configuredSiteUrl =
   process.env.RENDER_EXTERNAL_URL?.trim() ||
   "http://localhost:3100";
 
-const configuredEmail = process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "loganchart@gmail.com";
 const configuredResumeUrl =
   process.env.NEXT_PUBLIC_RESUME_URL?.trim() || "/resume/logan-hartman-product-engineer-resume.pdf";
 
@@ -15,7 +14,7 @@ export const profile = {
     "Product engineer focused on workflow systems, guarded AI implementation, and production accountability.",
   supportingLine:
     "I map how people work, translate ambiguity into product decisions, and ship software that makes operations easier to run.",
-  email: configuredEmail,
+  email: "spotlightstudiosnyc@gmail.com",
   resumeUrl: configuredResumeUrl,
   linkedIn: "https://www.linkedin.com/in/logan-hartman4104/",
   github: "https://github.com/logan-hart",
